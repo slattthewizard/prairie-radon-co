@@ -181,7 +181,8 @@
   },
   {
     "draft": "drafts/neighbour-radon-test-results-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-06T22:16:11.486533Z"
   },
   {
     "draft": "drafts/radon-myths-2026-11-23.md",
