@@ -102,7 +102,7 @@ We could not find a single Saskatoon contractor who publishes a mitigation price
 
 Read that table as a rough frame, not a Saskatoon price list. The nearest Prairie figures are Winnipeg's and Regina's, and your quote could land inside those ranges or outside them. Only a certified professional who has seen your basement can quote your house. Our [radon mitigation cost page](/radon-mitigation-cost/) has more detail on what drives the number.
 
-If you already have a long-term result over 200, the next step is a written quote from a C-NRPP certified mitigation professional. Call [(204) 555-0173](tel:+12045550173) or send the [contact form](/#contact), and we will try to put you in touch with one who serves Saskatoon.
+If you already have a long-term result over 200, the next step is a written quote from a C-NRPP certified mitigation professional. Call [(204) 555-0173](tel:+12045550173) or send the [contact form](/#contact), and we will try to put you in touch with one who serves Saskatoon. The [radon testing and mitigation in Saskatoon](/radon-saskatoon/) page has the local summary.
 
 ## Help with the cost in Saskatchewan
 

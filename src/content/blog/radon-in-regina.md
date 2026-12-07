@@ -119,7 +119,7 @@ The fan and electricity numbers are old national estimates, not Regina or SaskPo
 
 Getting two quotes is reasonable. Ask each professional for their C-NRPP number and check it in the directory yourself.
 
-If your long-term result is over 200 and you want a quote, [call (204) 555-0173](tel:+12045550173) or [use the contact form](/#contact). We put Regina homeowners in touch with certified radon mitigation professionals who look at the house and quote the job.
+If your long-term result is over 200 and you want a quote, [call (204) 555-0173](tel:+12045550173) or [use the contact form](/#contact). We put Regina homeowners in touch with certified radon mitigation professionals who look at the house and quote the job. The [radon testing and mitigation in Regina](/radon-regina/) page has the local summary.
 
 ### Money help in Saskatchewan
 

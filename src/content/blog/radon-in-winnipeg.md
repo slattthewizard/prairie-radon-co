@@ -115,7 +115,7 @@ These are advertised and published figures, attributed to where they came from. 
 
 The Regina installer notes that crawl spaces or multiple suction points can push a job higher, and that holds for any house. The fan figures are national and dated, so treat them as a rough guide if an older system gets noisy.
 
-If you have a result over 200, [call (204) 555-0173](tel:+12045550173) and we'll put you in touch with a C-NRPP certified mitigation professional who can look at the house and quote it. Or [use the contact form](/#contact).
+If you have a result over 200, [call (204) 555-0173](tel:+12045550173) and we'll put you in touch with a C-NRPP certified mitigation professional who can look at the house and quote it. Or [use the contact form](/#contact). The [radon testing and mitigation in Winnipeg](/radon-winnipeg/) page has the local summary.
 
 ## Help paying for radon mitigation in Manitoba
 
