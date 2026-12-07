@@ -86,6 +86,8 @@ In Saskatchewan, Lung Saskatchewan has offered reimbursement in the past; check 
 
 ## Three Prairie houses, three different installs
 
+*These are illustrative examples, not real customers or real test results.*
+
 These are composite examples to show how the design changes with the house. They are not real customers.
 
 Take a 1962 bungalow in St. Vital with a finished basement bedroom and an open sump in the utility room. The long-term test came back over the guideline. Here the sump is both a leak and an opportunity. Health Canada describes capping and sealing a sump so it keeps draining water and also serves as the suction point. If a floor drain connects to it, a trap seal is needed. With the fan in the utility room and a short run out through the rim joist, the pipe stays warm and out of the bedroom. The Winnipeg advertised range of about $1,500 to $3,000 is the reference point. If the owner books between 30 November and 20 May, one Winnipeg installer adds 20%, so ask about that before picking a date.

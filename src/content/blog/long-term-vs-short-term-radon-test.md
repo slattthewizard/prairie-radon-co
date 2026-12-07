@@ -68,6 +68,8 @@ HomeRadonTest.ca kits are analysed at the Saskatchewan Research Council lab, and
 
 ## Three Prairie situations, and which test fits
 
+*These are illustrative examples, not real customers or real test results.*
+
 These are made-up but typical examples. The figures come from Health Canada, the lung associations and what local installers advertise.
 
 **A 1962 bungalow in St. Vital with a finished basement bedroom.** The family borrows a Winnipeg library monitor in January, runs it for the three-week loan, and it shows a figure under 200 Bq/m3. Tempting to stop there. But a teenager sleeps down there, and three weeks is well short of 91 days. For about $70 they can put a long-term kit in that bedroom, at breathing height, and have a result that actually lines up with the guideline by spring. If it comes back low, they've got a real answer. If it doesn't, they've found out before another winter goes by. For context, 37.4% of the Winnipeg homes tested in the 2024 Cross-Canada Survey were at or above 200.

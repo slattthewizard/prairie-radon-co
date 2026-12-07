@@ -63,6 +63,8 @@ A few notes on that table. Lung Saskatchewan has offered its own reimbursement i
 
 ## Three Prairie situations where C-NRPP decides things
 
+*These are illustrative examples, not real customers or real test results.*
+
 These are composites of common situations, not customer stories. The numbers come from published sources.
 
 **A library monitor reading 480 Bq/m3 in a Regina rec room.** The Regina Public Library lends 30 digital radon kits for three weeks, no renewals. A three-week reading is a screening, not a long-term test. At 480 Bq/m3 it's well worth following up, but it isn't the number a grant will accept: Lungs Matter needs a 90+ day result from a C-NRPP approved kit, and homeowner-level digital monitors don't qualify. One kit supplier lists long-term kits at $70.00 before tax, and the Manitoba government puts kits "between $50 and $100". Health Canada's advice above 200 Bq/m3 is to take corrective action within a year, so a 91-day test fits inside that window. If the long-term number confirms it, a Regina installer quotes $2,500 to $3,500, with crawl spaces or multiple suction points costing more.

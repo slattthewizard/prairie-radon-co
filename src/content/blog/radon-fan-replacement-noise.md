@@ -79,6 +79,8 @@ One limit is worth being clear about. A healthy manometer tells you the fan is p
 
 ## Three Prairie radon fan situations
 
+*These are illustrative examples, not real customers or real test results.*
+
 These are composite examples, not real customers. The details are there so you can recognise your own house.
 
 **A noisy radon fan on the side of a Moose Jaw house.** The system went in years ago, with the fan mounted outside on the wall. Last winter it started a low grinding sound on cold mornings, and by spring it ran rough all day. The manometer still showed a difference, so the fan was still pulling, just not for much longer.

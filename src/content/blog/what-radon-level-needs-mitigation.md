@@ -66,6 +66,8 @@ These are unweighted convenience samples. They describe the homes that were test
 
 ## Three Prairie results and what each one means
 
+*These are illustrative examples, not real customers or real test results.*
+
 The same guideline plays out very differently depending on what kind of number you have and what kind of house it came from. Here are three common situations, with names and addresses left out.
 
 ### A library monitor reading 480 Bq/m3 in a Regina rec room

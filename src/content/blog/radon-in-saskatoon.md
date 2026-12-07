@@ -60,6 +60,8 @@ The [radon testing page](/radon-testing/) lays out the full testing process if y
 
 ## Three Saskatoon situations, and what each one needs
 
+*These are illustrative examples, not real customers or real test results.*
+
 These are made-up examples built from common situations, not real customers. The figures are real and sourced.
 
 **The library monitor that reads "fine-ish".** A 1960s bungalow with a basement bedroom for a teenager. The family borrows a library monitor in November and after a week it shows around 150 Bq/m3. Under 200, so done? Not yet. A week in early winter is a screening number, and that 100 to 199 band is where 44.3% of the tested Saskatoon homes fell. The sensible move is a long-term kit (about $70 from one supplier) in the bedroom, left through to spring. If the annual result comes back under 200, they have an answer they can trust. If it comes back over, they have a result worth taking to a certified mitigator. If they might apply for the Lungs Matter grant later, the kit needs to be a C-NRPP certified one, so check before buying.

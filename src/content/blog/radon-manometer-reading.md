@@ -68,6 +68,8 @@ If the fan is humming but the gauge says it isn't pulling, resist the urge to re
 
 ## Three Prairie scenarios, with the numbers
 
+*These are illustrative examples, not real customers or real test results.*
+
 These are composites built from common situations, not real customers.
 
 **A 1960s St. Vital bungalow with a basement bedroom.** The system was put in after a long-term test over the guideline, with the pipe running up through the attached garage and out above the roof. In a January cold snap the owner notices the U-tube has gone level while the fan still hums. Health Canada warns that a fan and pipe outside the living space will cool in cold months, "leading to condensation and possibly ice, which can damage the fan." Ice at the exhaust is a likely suspect here, but only an inspection confirms it. If the fan is damaged, Health Canada's 2014 national estimate is $200 to $300 for the replacement. The same guide notes that condensation problems can be reduced by placing the fan indoors with a shorter discharge near ground level, which is a conversation to have with the professional, not a DIY job in February.

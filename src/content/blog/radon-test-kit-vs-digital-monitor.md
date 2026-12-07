@@ -78,6 +78,8 @@ Regina Public Library has 30 kits on a three-week loan with no renewals, for Reg
 
 ## Three Prairie situations and the detector that fits
 
+*These are illustrative examples, not real customers or real test results.*
+
 These are composite examples to show the thinking, not customer stories.
 
 The first is a library monitor reading 480 Bq/m3 in a Regina rec room in early December. That's well over 200, and not a shock: 46.6% of the Regina homes tested in the 2024 Cross-Canada survey came in at or above 200. It's still a three-week screening reading, though. The sensible move is a $70 long-term kit in the rec room, at least 30 cm above the floor and 30 cm from the walls, away from the sump and any vents, left through the winter. Health Canada recommends corrective action within one year of a result over 200, so a proper three-month test fits inside that window. For a sense of scale, a Regina installer quotes $2,500 to $3,500 for a system, more for crawl spaces or multiple suction points.

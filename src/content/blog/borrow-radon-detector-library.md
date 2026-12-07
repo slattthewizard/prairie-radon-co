@@ -84,6 +84,8 @@ The long-term kit is the step we'd point almost everyone to, whatever the librar
 
 ## Three library readings and what happened next
 
+*These are illustrative examples, not real customers or real test results.*
+
 These are composite situations, not real households, but the numbers behave the way library readings do.
 
 **A 1962 bungalow in St. Vital with a finished basement bedroom.** The family borrowed a kit from their Winnipeg branch in November and left it by the bed for ten days. It settled around 330 Bq/m3. The instinct was to call an installer that week. They did the sensible thing instead and ordered a long-term kit, about $70 before tax, and set it in the same spot for three months over the winter. If that result comes back over 200, Health Canada recommends fixing it within a year, which leaves time to get two quotes. Winnipeg installers advertise systems from about $1,500 to $3,000, which gives them a yardstick for whatever a certified mitigation professional quotes. If the long-term number comes in lower, they've saved themselves the cost of a system they didn't need.

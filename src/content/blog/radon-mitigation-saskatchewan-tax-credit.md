@@ -92,6 +92,8 @@ Running costs are small but not zero. Health Canada's 2014 national figures put 
 
 ## Three Saskatchewan homes, three different answers
 
+*These are illustrative examples, not real customers or real test results.*
+
 These are composites to show how the rules play out. They aren't real clients.
 
 A 1970s bungalow in Regina with a basement rec room where the kids spend their evenings. The owners borrow a digital monitor from the library for three weeks in January, and it reads 480 Bq/m3. That's a screening number, not a result, so they order a 90-day lab kit (HomeRadonTest.ca lists it at $70.00 before tax) and set it in the rec room, 30 cm off the floor and away from the walls and the sump. It comes back over 200. Say the C-NRPP professional's quote lands at $3,000, inside the range the Regina installer advertises. Their income is above the provincial median, so Lungs Matter is out. The tax credit, if CRA accepts it, is worth $210 on the $2,000 above the base.

@@ -81,6 +81,8 @@ For a closer look at what a professional job includes, see our [radon mitigation
 
 ## Three Prairie homes where the DIY question comes up
 
+*These are illustrative examples, not real customers or real test results.*
+
 These are typical situations, not real customers.
 
 **A 1962 bungalow in St. Vital with a basement bedroom.** The owners ran a 91-day test through the winter and got a result over 200 Bq/m3 in the room where their teenager sleeps. One of them is handy and wants to do the job himself. The numbers deserve a second look first.

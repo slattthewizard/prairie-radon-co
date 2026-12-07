@@ -75,6 +75,8 @@ Our [radon testing](/radon-testing/) page covers the options in more detail. If 
 
 ## Three Prairie retrofit scenarios
 
+*These are illustrative examples, not real customers or real test results.*
+
 These are composite examples, not real clients.
 
 **A 1962 bungalow in St. Vital with a finished basement bedroom.** The owners tested years ago with a kit and got a result under 200. This summer they replaced every window and had the attic topped up and sealed. The old result describes a house whose air moved differently. The sensible move is a $70 long-term kit in the basement bedroom from October into the new year. If it comes back high, Winnipeg installers advertise systems from about $1,500 to $3,000. Manitoba Hydro's Home Energy Efficiency Loan covers radon mitigation up to $5,000 over 5 years at 6.2% (O.A.C.), but check how much of your loan room the windows already used, because the loan has a $12,500 limit per residence.

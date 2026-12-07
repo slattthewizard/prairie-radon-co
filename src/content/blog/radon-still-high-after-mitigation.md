@@ -89,6 +89,8 @@ For context on full systems: Winnipeg installers advertise systems from about $1
 
 ## Three Prairie scenarios
 
+*These are illustrative examples, not real customers or real test results.*
+
 These are composites of common situations, not customer stories.
 
 **A 1962 bungalow in St. Vital with a finished basement bedroom.** The system went in at a price inside the Winnipeg advertised range of about $1,500 to $3,000. The first-winter long-term test, in the same bedroom spot as the original, came back over 200. The manometer showed a level difference and the fan hummed, so the system was running. In the laundry room, an old floor drain ran into a sump with a loose lid. The fan was pulling from under the slab while the open sump let soil air straight in. The fix to discuss with a certified professional: an airtight cover with a trap on the drain, then another 91-day test. A new kit costs $50 to $100; the lid and trap are quoted on site.

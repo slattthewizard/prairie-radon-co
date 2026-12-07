@@ -72,6 +72,8 @@ The [library borrowing guide](/blog/borrow-radon-detector-library/) goes through
 
 ## Three Prairie homes, three timing decisions
 
+*These are illustrative examples, not real customers or real test results.*
+
 These are illustrations, not real clients.
 
 **A 1962 bungalow in St. Vital with a finished basement bedroom.** The owners heard a radio piece about radon in May and ordered a $70 long-term kit straight away. Their question was whether to open it now. If the detector sits out from May to August, none of its 91 days lands in the heating season, and Health Canada would have them test again. The better move is to keep the kit sealed until October and set it up in the basement bedroom, since that's where someone sleeps eight hours a night. It comes back to the lab around New Year's. The kit costs the same either way. Waiting four months just means they only pay for it once.

@@ -67,6 +67,8 @@ Two things stand out from that list. First, most of these openings are normal, n
 
 ## Three Prairie houses, three ways radon got in
 
+*These are illustrative examples, not real customers or real test results.*
+
 These are composite, anonymised examples. The houses are typical; the figures quoted are the published ones in our sources, not quotes for these jobs.
 
 A 1962 bungalow in St. Vital with a finished basement bedroom. The slab has the fine cracks you'd expect after sixty-odd years, a floor drain by the furnace, and an old open sump in the laundry room. The owners bought a long-term kit (one online seller lists a long-term kit at $70.00 before tax; the Manitoba government puts kits "between $50 and $100") and set it up in the bedroom, 30 cm off the floor, in November. It came back over 200 Bq/m3. The quotes they got focused on a sealed sump lid, sealing the drain and a sub-slab system. For scale, Winnipeg installers advertise systems from about $1,500 to $3,000. The Manitoba Hydro Home Energy Efficiency Loan can cover radon mitigation up to $5,000 over 5 years at 6.2% (O.A.C.), with a C-NRPP certified contractor.

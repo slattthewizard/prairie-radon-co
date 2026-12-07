@@ -74,6 +74,8 @@ If you plan to use a digital monitor as your long-term test, it should be one on
 
 ## Three common sale-time situations
 
+*These are illustrative examples, not real customers or real test results.*
+
 These are composites, not real clients. The numbers come from published sources, not from any job we did.
 
 **A 1962 bungalow in St. Vital with a finished basement bedroom.** The buyers have a ten-day inspection condition and August possession. The inspector flags radon as "unknown." Library monitors aren't lending until November.

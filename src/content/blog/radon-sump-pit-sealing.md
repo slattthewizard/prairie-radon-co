@@ -72,6 +72,8 @@ That last row is the only one with real price data behind it, and it's for a who
 
 ## Three Prairie basements, three different answers
 
+*These are illustrative examples, not real customers or real test results.*
+
 These are illustrative situations, not customer stories. They show how the sump question plays out depending on what you already know.
 
 **An older St. Vital bungalow with a basement bedroom.** The sump sits in the utility room under a piece of plywood, and nobody has ever tested. The right move here is a $70 long-term kit in the bedroom, well away from the pit, left for at least 91 days over the winter. Screwing down a better lid first is tempting, but it muddies the picture: you'd be testing a house you've already changed, with no baseline. If the result comes back over 200, a certified professional will look at whether the sump and its weeping tile make a good suction point. Winnipeg installers advertise systems from about $1,500 to $3,000. In Manitoba, the Manitoba Hydro Home Energy Efficiency Loan covers radon mitigation up to $5,000 over 5 years at 6.2% (O.A.C.), paid on the energy bill, as long as the contractor is C-NRPP certified.

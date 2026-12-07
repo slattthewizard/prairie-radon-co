@@ -80,6 +80,8 @@ Two cheaper-sounding fixes deserve a warning. Sealing cracks on its own isn't a 
 
 ## Three houses, three ways the number can go
 
+*These are illustrative examples, not real customers or real test results.*
+
 These are illustrations built from the ranges above, not real jobs.
 
 **A 1962 bungalow in St. Vital with a finished basement bedroom.** The owners ran a long-term test in the bedroom from November to March and got a result over 200. The slab is simple and there's a clear route for the pipe out through the rim joist. If the installer finds one suction point will do the job, this is the kind of house Winnipeg's advertised ranges are written for: somewhere in the $1,800 to $2,800 band one Winnipeg installer calls common. If they book the install between 30 November and 20 May with the installer that charges an off-season surcharge, they should expect that extra 20% on top.

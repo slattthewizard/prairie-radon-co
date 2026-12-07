@@ -85,6 +85,8 @@ A borrowed monitor follows the same placement rules. Three weeks in the right ro
 
 ## Three placement mistakes, and what they cost
 
+*These are illustrative examples, not real customers or real test results.*
+
 These three houses are illustrations built from the rules above, not stories about real customers.
 
 **A 1962 bungalow in St. Vital.** The basement has a teenager's bedroom at one end and the laundry room and sump at the other. The long-term kit goes on the laundry shelf above the sump because that's where it's out of the way. After 91 days the result comes back well over 200. The trouble is that the number describes air above a hole in the slab, not the bedroom. The fix is another long-term kit, $50 to $100 by the Manitoba government's figure, in the bedroom, 30 cm up and away from the walls, and another three months. If the bedroom also reads over 200, Winnipeg installers advertise systems from about $1,500 to $3,000, and any proper install will seal that sump pit anyway. A Manitoba Hydro Home Energy Efficiency Loan can cover radon mitigation up to $5,000 over 5 years at 6.2% (O.A.C.), provided the contractor is C-NRPP certified.

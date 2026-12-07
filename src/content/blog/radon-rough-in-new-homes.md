@@ -116,6 +116,8 @@ There's currently no federal radon tax credit that we could find.
 
 ## Three typical situations with a capped radon rough-in
 
+*These are illustrative examples, not real customers or real test results.*
+
 These are composites, not customers. They show how the rough-in plays out in real houses.
 
 **A 2015 Winnipeg build with a capped radon rough-in that was never activated.** The basement is finished, with a kids' bedroom and a rec room. The owners find the labelled cap in the utility room and figure they're covered. A library monitor borrowed in November reads high, so they leave a $70 long-term kit in the bedroom, 30 cm off the floor, through the winter. The 91-day result is over 200. Because the pipe is in an open room, activation looks straightforward, but they still get a C-NRPP professional to confirm the sump is sealed and to quote. Winnipeg installers advertise full systems from about $1,500 to $3,000, and the Manitoba Hydro loan could spread the cost over five years.
