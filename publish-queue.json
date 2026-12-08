@@ -186,7 +186,8 @@
   },
   {
     "draft": "drafts/radon-myths-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-08T04:01:24.606454Z"
   },
   {
     "draft": "drafts/radon-in-moose-jaw-2026-11-23.md",
