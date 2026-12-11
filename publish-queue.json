@@ -201,7 +201,8 @@
   },
   {
     "draft": "drafts/passive-radon-system-vs-active-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-11T07:29:03.015425Z"
   },
   {
     "draft": "drafts/radon-units-bq-m3-pci-l-2026-11-23.md",
